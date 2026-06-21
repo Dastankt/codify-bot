@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Codify — школа программирования в Бишкеке</title>
+<meta name="description" content="Codify: IT-школа для детей 7–17 лет и курсы Codify Lab для взрослых. 3 филиала в Бишкеке." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-row">
+    <div class="logo">
+      <span class="logo-mark">&lt;/&gt;</span>
+      <span class="logo-text">Codify</span>
+    </div>
+    <nav class="site-nav">
+      <a href="#tracks">Программа</a>
+      <a href="#branches">Филиалы</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+    <button class="btn btn-primary" id="nav-cta">Спросить бота</button>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <div class="eyebrow">codify-lab / bishkek</div>
+        <h1 class="hero-title">
+          <span class="code-line"
+            >const <span class="tok-var">путь</span> = [<span class="tok-str">"Scratch"</span>, <span class="tok-str">"Roblox"</span>, <span class="tok-str">"JS"</span>, <span class="tok-str">"Python"</span>, <span class="tok-str">"Хакатон"</span>];</span
+          >
+        </h1>
+        <p class="hero-sub">
+          Школа программирования в Бишкеке для детей 7–17 лет и курсы Codify Lab для взрослых.
+          Понятная программа, менторы рядом, путь от первой строчки кода до своего проекта.
+        </p>
+        <div class="hero-stats">
+          <div class="stat"><span class="stat-num">7–17</span><span class="stat-label">лет, детская школа</span></div>
+          <div class="stat"><span class="stat-num">3</span><span class="stat-label">филиала в Бишкеке</span></div>
+          <div class="stat"><span class="stat-num">7</span><span class="stat-label">этапов до хакатона</span></div>
+        </div>
+        <div class="hero-actions">
+          <button class="btn btn-primary" id="hero-cta">Спросить бота о курсах</button>
+          <a class="btn btn-ghost" href="#tracks">Смотреть программу</a>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <div class="ide-window">
+          <div class="ide-titlebar">
+            <span class="dot dot-red"></span><span class="dot dot-amber"></span><span class="dot dot-mint"></span>
+            <span class="ide-filename">codify-bot.chat</span>
+          </div>
+          <div class="ide-tabs">
+            <span class="ide-tab active">scratch.js</span>
+            <span class="ide-tab">roblox.lua</span>
+            <span class="ide-tab">index.html</span>
+            <span class="ide-tab">hackathon.py</span>
+          </div>
+          <div class="ide-body">
+            <p><span class="ide-num">1</span><span class="ide-comment">// бесплатная IT-диагностика — 60 минут</span></p>
+            <p><span class="ide-num">2</span><span class="tok-kw">function</span> <span class="tok-fn">записаться</span>() {</p>
+            <p><span class="ide-num">3</span>&nbsp;&nbsp;<span class="tok-kw">return</span> <span class="tok-str">"спросите бота в углу экрана"</span>;</p>
+            <p><span class="ide-num">4</span>}</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="tracks" id="tracks">
+    <div class="container">
+      <h2 class="section-title">Путь ученика — 7 этапов</h2>
+      <p class="section-sub">Программа выстроена по возрасту: от визуальной логики до командного хакатона.</p>
+      <div class="track-row">
+        <div class="track-card">
+          <span class="track-age">7–9 лет</span>
+          <span class="track-name">Scratch</span>
+          <span class="track-desc">Код как конструктор: первая логика, первая игра.</span>
+        </div>
+        <div class="track-card">
+          <span class="track-age">10–13 лет</span>
+          <span class="track-name">Roblox Studio</span>
+          <span class="track-desc">Roblox → Roblox Pro: свои игровые миры.</span>
+        </div>
+        <div class="track-card">
+          <span class="track-age">14–17 лет</span>
+          <span class="track-name">HTML/CSS → JS → Python</span>
+          <span class="track-desc">Серьёзные инструменты и свой стартап-проект.</span>
+        </div>
+        <div class="track-card track-card-accent">
+          <span class="track-age">финал</span>
+          <span class="track-name">Хакатон</span>
+          <span class="track-desc">Командная разработка проекта и защита.</span>
+        </div>
+      </div>
+      <p class="track-footnote">Для взрослых — отдельная академия <strong>Codify Lab</strong>: Front-end, Back-end, мобильная разработка, UX/UI, Project Management, QA. Вечерние курсы и буткемпы.</p>
+    </div>
+  </section>
+
+  <section class="branches" id="branches">
+    <div class="container">
+      <h2 class="section-title">Филиалы в Бишкеке</h2>
+      <p class="section-sub">Работаем ежедневно с 9:00 до 19:00.</p>
+      <div class="branch-row">
+        <a class="branch-card" href="https://2gis.kg/bishkek/firm/70000001063954838?m=74.616873%2C42.829086%2F18" target="_blank" rel="noopener">
+          <span class="branch-name">7мкр</span>
+          <span class="branch-address">26/2</span>
+          <span class="branch-link">Открыть на карте →</span>
+        </a>
+        <a class="branch-card" href="https://2gis.kg/bishkek/firm/70000001112462906?m=74.570392%2C42.840524%2F18.11" target="_blank" rel="noopener">
+          <span class="branch-name">Джал</span>
+          <span class="branch-address">ул. Тыналиева, 2/7</span>
+          <span class="branch-link">Открыть на карте →</span>
+        </a>
+        <a class="branch-card" href="https://2gis.kg/bishkek/firm/70000001038163168?m=74.625106%2C42.872594%2F16.05" target="_blank" rel="noopener">
+          <span class="branch-name">ТРЦ Dordoi Plaza</span>
+          <span class="branch-address">ул. Ибраимова, 115</span>
+          <span class="branch-link">Открыть на карте →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" id="contacts">
+  <div class="container footer-row">
+    <div>
+      <div class="logo"><span class="logo-mark">&lt;/&gt;</span><span class="logo-text">Codify</span></div>
+      <p class="footer-muted">Школа программирования в Бишкеке</p>
+    </div>
+    <div class="footer-contacts">
+      <a href="tel:+996500431430">+996 500 431 430</a>
+      <a href="mailto:info@codifylab.com">info@codifylab.com</a>
+      <a href="https://codifylab.com" target="_blank" rel="noopener">codifylab.com</a>
+    </div>
+  </div>
+</footer>
+
+<!-- Chat widget -->
+<div id="chat-widget" class="chat-widget">
+  <button id="chat-bubble" class="chat-bubble" aria-label="Открыть чат с ботом Codify" aria-expanded="false">
+    <svg class="bubble-icon-chat" width="26" height="26" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M4 4h16v12H8l-4 4V4z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+    </svg>
+    <svg class="bubble-icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+    </svg>
+    <span class="bubble-dot"></span>
+  </button>
+
+  <div id="chat-panel" class="chat-panel" role="dialog" aria-label="Чат с ботом Codify" hidden>
+    <div class="chat-panel-header">
+      <div class="chat-panel-titlebar">
+        <span class="dot dot-red"></span><span class="dot dot-amber"></span><span class="dot dot-mint"></span>
+        <span class="chat-panel-filename">codify-bot.chat</span>
+      </div>
+      <div class="chat-panel-identity">
+        <div class="bot-avatar">{ }</div>
+        <div>
+          <div class="bot-name">Кодик · бот Codify</div>
+          <div class="bot-status"><span class="status-dot"></span>на связи</div>
+        </div>
+        <button id="chat-close" class="chat-close" aria-label="Закрыть чат">✕</button>
+      </div>
+    </div>
+
+    <div id="chat-messages" class="chat-messages" aria-live="polite"></div>
+
+    <div id="quick-buttons" class="quick-buttons"></div>
+
+    <form id="chat-form" class="chat-form">
+      <input id="chat-input" class="chat-input" type="text" placeholder="Напишите вопрос…" autocomplete="off" maxlength="500" />
+      <button id="chat-send" class="chat-send" type="submit" aria-label="Отправить">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M3 11l18-7-7 18-2.5-7.5L3 11z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+        </svg>
+      </button>
+    </form>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+{
+  "name": "codify-school-bot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI чат-бот школы Codify — статический сайт + Vercel Serverless Function, проксирующая запросы к Gemini API.",
+  "engines": {
+    "node": ">=18"
+  }
+}
